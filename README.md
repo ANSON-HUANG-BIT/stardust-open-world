@@ -1,1 +1,2 @@
-# stardust-open-world
+# 星尘大世界
+开放世界浏览器游戏，开发中。
